@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Banks cut government debt holdings to increase advances as deposit growth slows",
+    "ml_sentiment": "positive",
+    "ml_confidence": 0.57,
+    "qwen_sentiment": "neutral"
+  },
+  {
+    "title": "THE THREE PAPER TIGERS EARN THEIR STRIPES \u2013 THE NEW REASON2RESIST PODCAST MEASURES WORDS AGAINST DEEDS",
+    "ml_sentiment": "neutral",
+    "ml_confidence": 0.81,
+    "qwen_sentiment": "neutral"
+  },
+  {
+    "title": "sidespace: Align Stakeholders. Prioritize Projects. Drive",
+    "ml_sentiment": "neutral",
+    "ml_confidence": 0.73,
+    "qwen_sentiment": "neutral"
+  },
+  {
+    "title": "Tech stocks surge after NVIDIA beats earnings expectations",
+    "ml_sentiment": "neutral",
+    "ml_confidence": 0.48,
+    "qwen_sentiment": "positive"
+  },
+  {
+    "title": "Oil prices plunge 5% on weak global demand forecasts",
+    "ml_sentiment": "neutral",
+    "ml_confidence": 0.45,
+    "qwen_sentiment": "negative"
+  }
+]

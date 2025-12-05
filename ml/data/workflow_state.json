@@ -1,0 +1,135 @@
+{
+  "news_titles": [
+    "Banks cut government debt holdings to increase advances as deposit growth slows",
+    "THE THREE PAPER TIGERS EARN THEIR STRIPES \u2013 THE NEW REASON2RESIST PODCAST MEASURES WORDS AGAINST DEEDS",
+    "sidespace: Align Stakeholders. Prioritize Projects. Drive",
+    "Tech stocks surge after NVIDIA beats earnings expectations",
+    "Oil prices plunge 5% on weak global demand forecasts"
+  ],
+  "ml_predictions": [
+    {
+      "text": "Banks cut government debt holdings to increase advances as deposit growth slows",
+      "predicted_sentiment": "positive",
+      "confidence": 0.57,
+      "all_probabilities": {
+        "negative": 0.1,
+        "neutral": 0.33,
+        "positive": 0.57
+      }
+    },
+    {
+      "text": "THE THREE PAPER TIGERS EARN THEIR STRIPES \u2013 THE NEW REASON2RESIST PODCAST MEASURES WORDS AGAINST DEE...",
+      "predicted_sentiment": "neutral",
+      "confidence": 0.815,
+      "all_probabilities": {
+        "negative": 0.0,
+        "neutral": 0.815,
+        "positive": 0.185
+      }
+    },
+    {
+      "text": "sidespace: Align Stakeholders. Prioritize Projects. Drive",
+      "predicted_sentiment": "neutral",
+      "confidence": 0.73,
+      "all_probabilities": {
+        "negative": 0.16,
+        "neutral": 0.73,
+        "positive": 0.11
+      }
+    },
+    {
+      "text": "Tech stocks surge after NVIDIA beats earnings expectations",
+      "predicted_sentiment": "neutral",
+      "confidence": 0.48,
+      "all_probabilities": {
+        "negative": 0.255,
+        "neutral": 0.48,
+        "positive": 0.265
+      }
+    },
+    {
+      "text": "Oil prices plunge 5% on weak global demand forecasts",
+      "predicted_sentiment": "neutral",
+      "confidence": 0.45,
+      "all_probabilities": {
+        "negative": 0.325,
+        "neutral": 0.45,
+        "positive": 0.225
+      }
+    }
+  ],
+  "qwen_predictions": [
+    "neutral",
+    "neutral",
+    "neutral",
+    "positive",
+    "negative"
+  ],
+  "combined_results": [
+    {
+      "title": "Banks cut government debt holdings to increase advances as deposit growth slows",
+      "ml_sentiment": "positive",
+      "ml_confidence": 0.57,
+      "qwen_sentiment": "neutral"
+    },
+    {
+      "title": "THE THREE PAPER TIGERS EARN THEIR STRIPES \u2013 THE NEW REASON2RESIST PODCAST MEASURES WORDS AGAINST DEEDS",
+      "ml_sentiment": "neutral",
+      "ml_confidence": 0.81,
+      "qwen_sentiment": "neutral"
+    },
+    {
+      "title": "sidespace: Align Stakeholders. Prioritize Projects. Drive",
+      "ml_sentiment": "neutral",
+      "ml_confidence": 0.73,
+      "qwen_sentiment": "neutral"
+    },
+    {
+      "title": "Tech stocks surge after NVIDIA beats earnings expectations",
+      "ml_sentiment": "neutral",
+      "ml_confidence": 0.48,
+      "qwen_sentiment": "positive"
+    },
+    {
+      "title": "Oil prices plunge 5% on weak global demand forecasts",
+      "ml_sentiment": "neutral",
+      "ml_confidence": 0.45,
+      "qwen_sentiment": "negative"
+    }
+  ],
+  "market_outlook": "bullish",
+  "workflow_status": "completed",
+  "predicted_articles": [
+    {
+      "title": "Banks cut government debt holdings to increase advances as deposit growth slows",
+      "ml_sentiment": "positive",
+      "ml_confidence": 0.57,
+      "qwen_sentiment": "neutral"
+    },
+    {
+      "title": "THE THREE PAPER TIGERS EARN THEIR STRIPES \u2013 THE NEW REASON2RESIST PODCAST MEASURES WORDS AGAINST DEEDS",
+      "ml_sentiment": "neutral",
+      "ml_confidence": 0.81,
+      "qwen_sentiment": "neutral"
+    },
+    {
+      "title": "sidespace: Align Stakeholders. Prioritize Projects. Drive",
+      "ml_sentiment": "neutral",
+      "ml_confidence": 0.73,
+      "qwen_sentiment": "neutral"
+    },
+    {
+      "title": "Tech stocks surge after NVIDIA beats earnings expectations",
+      "ml_sentiment": "neutral",
+      "ml_confidence": 0.48,
+      "qwen_sentiment": "positive"
+    },
+    {
+      "title": "Oil prices plunge 5% on weak global demand forecasts",
+      "ml_sentiment": "neutral",
+      "ml_confidence": 0.45,
+      "qwen_sentiment": "negative"
+    }
+  ],
+  "final_report": "# Financial Market Sentiment Report (ML + Qwen)\n\n**Analysis Date**: 2025-11-03 07:30\n**News Titles Analyzed**: 5 (3 from MarketAux API)\n**Overall Market Outlook**: **BULLISH**\n\n## Predictions Summary\n| Title | ML Sentiment (Confidence) | Qwen Sentiment |\n|-------|----------------------------|----------------|\n| Banks cut government debt holdings to increase advances as deposit growth slows | positive (0.57) | neutral |\n| THE THREE PAPER TIGERS EARN THEIR STRIPES \u2013 THE NEW REASON2RESIST PODCAST MEASUR... | neutral (0.81) | neutral |\n| sidespace: Align Stakeholders. Prioritize Projects. Drive | neutral (0.73) | neutral |\n| Tech stocks surge after NVIDIA beats earnings expectations | neutral (0.48) | positive |\n| Oil prices plunge 5% on weak global demand forecasts | neutral (0.45) | negative |\n\n> Combined analysis using trained ML model and Qwen LLM."
+}
